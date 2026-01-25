@@ -13,15 +13,15 @@ import {
 } from "lucide-react";
 
 export const PERSONAL_INFO = {
-  name: "Abhishek Ganvir",
+  name: "Sourabh Gupta",
   role: "Full Stack Developer",
   description: "A passionate developer focusing on building smart & scalable web & mobile applications. Continuous learner aiming for the IT industry by 2027.",
   experience: "3+ Years of Learning & Building",
   socials: {
-    linkedin: "https://linkedin.com/in/abhishekganvir",
-    github: "https://github.com/AbhishekGanvir",
-    instagram: "https://instagram.com/alright.abhi",
-    email: "mailto:contact@example.com" // Placeholder as email wasn't explicit
+    linkedin: "https://www.linkedin.com/in/sourabh-gupta-a72b67187",
+    github: "https://github.com/sgbro",
+    instagram: "https://www.instagram.com/peanut_buttterrrrrr",
+    email: "mailto:sourabhgupta815@gmail.com"
   }
 };
 

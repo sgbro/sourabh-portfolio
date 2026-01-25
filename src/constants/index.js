@@ -15,8 +15,8 @@ import {
 export const PERSONAL_INFO = {
   name: "Sourabh Gupta",
   role: "Full Stack Developer",
-  description: "A passionate developer focusing on building smart & scalable web & mobile applications. Continuous learner aiming for the IT industry by 2027.",
-  experience: "3+ Years of Learning & Building",
+  description: "A passionate FullStack developer focusing on building smart & scalable applications.",
+  experience: "4.5+ Years of Experience",
   socials: {
     linkedin: "https://www.linkedin.com/in/sourabh-gupta-a72b67187",
     github: "https://github.com/sgbro",
@@ -32,7 +32,7 @@ export const SKILLS = [
   { name: "TypeScript", category: "Frontend", level: 80 },
   { name: "HTML/CSS", category: "Frontend", level: 95 },
   { name: "Node.js", category: "Backend", level: 85 },
-  { name: "Express.js", category: "Backend", level: 85 },
+  { name: "Java", category: "Backend", level: 85 },
   { name: "MongoDB", category: "Backend", level: 80 },
   { name: "PostgreSQL", category: "Backend", level: 75 },
   { name: "Docker", category: "Tools", level: 60 },

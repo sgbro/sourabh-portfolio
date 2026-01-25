@@ -48,8 +48,8 @@ const EyeTracking = () => {
     >
       <Box
         sx={{
-          width: 7,
-          height: 7,
+          width: 10,
+          height: 10,
           bgcolor: '#000000',
           borderRadius: '50%',
           transform: `translate(${pupilPos.x}px, ${pupilPos.y}px)`,

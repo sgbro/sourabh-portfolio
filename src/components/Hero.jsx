@@ -1,11 +1,9 @@
 import React from "react";
-import { Box, Typography, Button, Container, Grid, IconButton, useTheme } from "@mui/material";
+import { Box, Typography, Button, Container, Grid, IconButton } from "@mui/material";
 import { ArrowRight, Download, Github, Linkedin, Mail, Instagram } from "lucide-react";
 import { PERSONAL_INFO } from "../constants";
 
 const Hero = () => {
-  const theme = useTheme();
-
   return (
     <Box
       id="hero"

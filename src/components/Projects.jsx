@@ -1,89 +1,90 @@
 import React from "react";
-import { Box, Container, Typography, Grid, Card, CardContent, CardActions, Button, Chip, CardMedia } from "@mui/material";
+import { Box, Container, Typography, Card, CardContent, CardActions, Button, CardMedia } from "@mui/material";
 import { Github, ExternalLink } from "lucide-react";
 import { PROJECTS } from "../constants";
+import TerminalHeading from "./TerminalHeading";
+
+// "IntervueAI" -> "intervueai/", shown like a directory listing.
+const toDirName = (title) => `${title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}/`;
 
 const Projects = () => {
   return (
     <Box id="projects" sx={{ py: 10, bgcolor: "transparent" }}>
       <Container maxWidth="lg">
-        <Typography variant="h2" sx={{ mb: 6, textAlign: "center", fontWeight: 700 }}>
-          Featured Projects
-        </Typography>
-        <Grid container spacing={4}>
-          {PROJECTS.map((project, index) => (
-            <Grid item xs={12} md={4} key={index}>
-              <Card 
+        <TerminalHeading command="ls -la ./projects" title="Featured Projects" />
+        <Box sx={{ display: "grid", gridTemplateColumns: { xs: "1fr", md: "repeat(3, minmax(0, 1fr))" }, gap: 3 }}>
+          {PROJECTS.map((project) => (
+              <Card
+                key={project.title}
                 elevation={0}
-                sx={{ 
-                    height: "100%", 
-                    display: "flex", 
-                    flexDirection: "column", 
-                    borderRadius: 4,
-                    border: "1px solid",
-                    borderColor: "divider",
-                    transition: "all 0.3s",
-                    "&:hover": {
-                        transform: "translateY(-8px)",
-                        boxShadow: "0 12px 24px rgba(0,0,0,0.05)"
-                    }
+                sx={{
+                  height: "100%",
+                  display: "flex",
+                  flexDirection: "column",
+                  bgcolor: "background.paper",
+                  transition: "border-color 0.2s, box-shadow 0.2s, transform 0.2s",
+                  "&:hover": {
+                    borderColor: "primary.main",
+                    boxShadow: "0 0 0 1px rgba(57, 255, 136, 0.2), 0 0 28px rgba(57, 255, 136, 0.12)",
+                    transform: "translateY(-4px)",
+                  },
+                  "&:hover img": { filter: "grayscale(0) brightness(0.9)" },
                 }}
               >
                 {project.image && (
-                    <CardMedia
-                        component="img"
-                        height="200"
-                        image={project.image}
-                        alt={project.title}
-                        sx={{ objectFit: "cover" }}
-                    />
+                  <CardMedia
+                    component="img"
+                    height="160"
+                    image={project.image}
+                    alt={project.title}
+                    sx={{
+                      objectFit: "cover",
+                      filter: "grayscale(1) brightness(0.6)",
+                      transition: "filter 0.3s",
+                      borderBottom: "1px solid",
+                      borderColor: "divider",
+                    }}
+                  />
                 )}
                 <CardContent sx={{ flexGrow: 1, p: 3 }}>
-                  <Typography variant="h5" component="div" gutterBottom sx={{ fontWeight: 700 }}>
-                    {project.title}
+                  <Typography sx={{ color: "secondary.main", fontSize: "0.85rem", mb: 1 }}>
+                    drwxr-xr-x
                   </Typography>
-                  <Typography variant="body2" color="text.secondary" sx={{ mb: 3, lineHeight: 1.6 }}>
+                  <Typography variant="h5" component="h3" sx={{ mb: 1.5, color: "text.primary" }}>
+                    {toDirName(project.title)}
+                  </Typography>
+                  <Typography variant="body2" sx={{ mb: 2.5 }}>
                     {project.description}
                   </Typography>
-                  <Box sx={{ display: "flex", gap: 1, flexWrap: "wrap", mb: 2 }}>
-                    {project.tags.map((tag) => (
-                      <Chip 
-                        key={tag} 
-                        label={tag} 
-                        size="small" 
-                        sx={{ 
-                            bgcolor: "rgba(0,0,0,0.05)", 
-                            fontWeight: 500,
-                            borderRadius: "6px"
-                        }} 
-                      />
-                    ))}
-                  </Box>
+                  <Typography sx={{ color: "primary.main", fontSize: "0.85rem" }}>
+                    {project.tags.map((tag) => `#${tag.toLowerCase().replace(/\s+/g, "-")}`).join(" ")}
+                  </Typography>
                 </CardContent>
-                <CardActions sx={{ p: 3, pt: 0 }}>
-                  <Button 
-                    size="small" 
+                <CardActions sx={{ p: 3, pt: 0, gap: 1 }}>
+                  <Button
+                    size="small"
                     startIcon={<Github size={16} />}
                     href={project.github}
                     target="_blank"
-                    sx={{ color: "text.primary" }}
+                    rel="noopener noreferrer"
+                    sx={{ color: "text.secondary", "&:hover": { color: "primary.main" } }}
                   >
-                    Code
+                    code
                   </Button>
-                  <Button 
-                    size="small" 
+                  <Button
+                    size="small"
                     startIcon={<ExternalLink size={16} />}
-                     href={project.link}
-                     target="_blank"
-                     sx={{ color: "text.primary" }}
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    sx={{ color: "text.secondary", "&:hover": { color: "primary.main" } }}
                   >
-                    Demo
+                    demo
                   </Button>
                 </CardActions>
               </Card>
-            </Grid>
           ))}
-        </Grid>
+        </Box>
       </Container>
     </Box>
   );

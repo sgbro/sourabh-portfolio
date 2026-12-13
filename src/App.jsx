@@ -8,13 +8,13 @@ import Experience from "./components/Experience";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import { Box } from "@mui/material";
-import InteractiveBackground from "./components/InteractiveBackground";
+import MatrixRain from "./components/MatrixRain";
 
 function App() {
   return (
     <Box sx={{ minHeight: "100vh", position: 'relative' }}>
-      {/* Dynamic Canvas Background */}
-      <InteractiveBackground />
+      {/* Binary matrix rain behind everything */}
+      <MatrixRain />
       
       {/* Foreground Content */}
       <Box sx={{ position: 'relative', zIndex: 1 }}>

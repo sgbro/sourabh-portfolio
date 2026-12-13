@@ -75,7 +75,7 @@ const Navbar = () => {
       }}
     >
       <Box sx={{ display: "flex", justifyContent: "center", mb: 4 }}>
-        <Code2 size={48} color={theme.palette.text.primary} />
+        <Code2 size={48} color={theme.palette.primary.main} />
       </Box>
       <List>
         {NAV_LINKS.map((item) => (
@@ -87,10 +87,10 @@ const Navbar = () => {
                 py: 2,
                 color: activeSection === item.href.substring(1) ? "primary.main" : "text.primary",
                 fontWeight: 600,
-                bgcolor: activeSection === item.href.substring(1) ? "rgba(0,0,0,0.05)" : "transparent"
+                bgcolor: activeSection === item.href.substring(1) ? "rgba(57, 255, 136, 0.08)" : "transparent"
               }}
             >
-              {item.title}
+              ./{item.title.toLowerCase()}
             </Button>
           </ListItem>
         ))}
@@ -113,11 +113,11 @@ const Navbar = () => {
           width: "fit-content",
           maxWidth: { xs: "95%", md: "850px" },
           mx: "auto",
-          borderRadius: "9999px",
-          background: "rgba(255, 255, 255, 0.65)",
+          borderRadius: "8px",
+          background: "rgba(13, 15, 19, 0.85)",
           backdropFilter: "blur(12px)",
-          border: "1px solid rgba(255, 255, 255, 0.6)",
-          boxShadow: "0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 10px 15px -3px rgba(0, 0, 0, 0.05)",
+          border: "1px solid #1c2028",
+          boxShadow: "0 10px 30px rgba(0, 0, 0, 0.5)",
           backgroundImage: "none",
           zIndex: 1100,
           padding: "5px", 
@@ -133,9 +133,14 @@ const Navbar = () => {
                 gap: 1
             }}
         >
-          {/* Left: Eye Tracker */}
-          <Box sx={{ display: "flex", alignItems: "center", pr: 2 }}>
+          {/* Left: Eye Tracker + prompt */}
+          <Box
+            component="a"
+            href="#hero"
+            sx={{ display: "flex", alignItems: "center", pr: 2, color: "text.primary", textDecoration: "none", fontWeight: 700, fontSize: "0.9rem" }}
+          >
             <EyeTracking />
+            ~/sourabh<Box component="span" sx={{ color: "primary.main" }}>$</Box>
           </Box>
 
           {/* Desktop Menu */}
@@ -163,8 +168,9 @@ const Navbar = () => {
                             style={{
                                 position: "absolute",
                                 inset: 0,
-                                backgroundColor: "#000000",
-                                borderRadius: "9999px",
+                                backgroundColor: "rgba(57, 255, 136, 0.12)",
+                                border: "1px solid rgba(57, 255, 136, 0.35)",
+                                borderRadius: "6px",
                                 zIndex: 0
                             }}
                         />
@@ -175,21 +181,21 @@ const Navbar = () => {
                         sx={{
                             position: "relative",
                             zIndex: 1,
-                            color: isActive ? "#ffffff" : "text.secondary",
-                            fontSize: "0.875rem",
+                            color: isActive ? "primary.main" : "text.secondary",
+                            fontSize: "0.85rem",
                             fontWeight: 500,
-                            px: 3,
+                            px: 2,
                             py: 1,
                             minWidth: "unset",
-                            borderRadius: "9999px",
+                            borderRadius: "6px",
                             transition: "color 0.2s",
                             "&:hover": {
-                                color: isActive ? "#ffffff" : "#000000",
+                                color: "primary.main",
                                 bgcolor: "transparent"
                             }
                         }}
                     >
-                        {item.title}
+                        ./{item.title.toLowerCase()}
                     </Button>
                 </Box>
               );
@@ -220,7 +226,7 @@ const Navbar = () => {
         ModalProps={{ keepMounted: true }}
         sx={{
           display: { xs: "block", md: "none" },
-          "& .MuiDrawer-paper": { boxSizing: "border-box", width: 280, borderRadius: "20px 0 0 20px" },
+          "& .MuiDrawer-paper": { boxSizing: "border-box", width: 280, borderRadius: "8px 0 0 8px", borderLeft: "1px solid #1c2028" },
         }}
       >
         {drawer}

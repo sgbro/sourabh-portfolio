@@ -20,8 +20,12 @@ const About = () => {
                 lineHeight: 1.8
             }}
         >
-          {PERSONAL_INFO.description}
-          <br /><br />
+          {PERSONAL_INFO.about.map((paragraph) => (
+            <React.Fragment key={paragraph}>
+              {paragraph}
+              <br /><br />
+            </React.Fragment>
+          ))}
           Current Role: {PERSONAL_INFO.role}
           <br />
           Experience: {PERSONAL_INFO.experience}

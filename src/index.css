@@ -1,10 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap');
 
 :root {
-  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  line-height: 1.6;
   font-weight: 400;
-  color-scheme: light;
+  color-scheme: dark;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -16,18 +16,13 @@ body {
   margin: 0;
   padding: 0;
   min-height: 100vh;
-  background-color: #ffffff;
-  /* Subtle grid pattern similar to reference */
-  background-image: 
-    linear-gradient(#f1f5f9 1px, transparent 1px), 
-    linear-gradient(90deg, #f1f5f9 1px, transparent 1px);
-  background-size: 40px 40px;
-  color: #000000;
+  background-color: #0a0b0d;
+  color: #c9d1d9;
 }
 
 ::selection {
-  background: #000000;
-  color: #ffffff;
+  background: #39ff88;
+  color: #0a0b0d;
 }
 
 /* Custom Scrollbar for Chrome/Safari/Edge */
@@ -36,28 +31,31 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #ffffff; 
+  background: #0a0b0d;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #d1d5db; 
+  background: #2d333b;
   border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #9ca3af; 
+  background: #39ff88;
 }
 
-/* Utilities */
-.glass-panel {
-  background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(0, 0, 0, 0.05);
+/* Blinking block cursor used in the hero and footer prompts */
+@keyframes cursor-blink {
+  50% { opacity: 0; }
 }
 
-.text-gradient {
-  background: linear-gradient(135deg, #000000 0%, #4b5563 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+.terminal-cursor {
+  display: inline-block;
+  margin-left: 2px;
+  color: #39ff88;
+  animation: cursor-blink 1s steps(1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .terminal-cursor { animation: none; }
 }

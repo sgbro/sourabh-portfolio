@@ -118,7 +118,7 @@ const Contact = () => {
                   sx={{
                     fontWeight: 700,
                     fontSize: "2rem",
-                    color: "black",
+                    color: "text.primary",
                     mb: 1,
                   }}
                 >

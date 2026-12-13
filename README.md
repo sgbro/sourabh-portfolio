@@ -39,7 +39,7 @@ src/
   constants/index.js site content: personal info, skills, projects, nav links
   components/        one component per section (Hero, About, Skills,
                      Projects, Experience, Contact, Navbar, Footer) plus
-                     the animated background and eye-tracking logo
+                     the binary matrix-rain background and eye-tracking logo
 ```
 
 Most content changes (bio, social links, skills, projects) only need edits to

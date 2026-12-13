@@ -140,7 +140,7 @@ const Contact = () => {
   const inputStyles = {
     "& .MuiOutlinedInput-root": {
       backgroundColor: "rgba(255, 255, 255, 0.03)",
-      borderRadius: "12px",
+      borderRadius: "4px",
       color: "text.primary",
       transition: "all 0.3s ease",
       "& fieldset": {
@@ -192,15 +192,18 @@ const Contact = () => {
             elevation={0}
             sx={{
               p: 4,
-              borderRadius: "24px",
-              background: "transparent",
+              borderRadius: "6px",
+              background: "rgba(13, 15, 19, 0.92)",
               backdropFilter: "blur(10px)",
-              border: "1px solid rgba(255, 255, 255, 0.05)",
+              border: "1px solid #1c2028",
               overflow: "hidden",
             }}
           >
             <Box sx={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", mb: 1 }}>
               <Box>
+                <Typography sx={{ color: "text.secondary", fontSize: "0.95rem", mb: 1 }}>
+                  <Box component="span" sx={{ color: "primary.main" }}>$</Box> ./contact --me
+                </Typography>
                 <Typography
                   variant="h3"
                   sx={{
@@ -312,24 +315,15 @@ const Contact = () => {
                 endIcon={sending ? <CircularProgress size={18} color="inherit" /> : <SendIcon />}
                 sx={{
                   mt: 1,
-                  background: "#000",
-                  border: "1px solid rgba(255, 255, 255, 0.1)",
                   height: "50px",
                   fontSize: "1rem",
-                  textTransform: "none",
-                  boxShadow: "none",
-                  "&:hover": {
-                    background: "#111",
-                    borderColor: "rgba(255, 255, 255, 0.3)",
-                    boxShadow: "0 4px 20px rgba(0,0,0,0.4)",
-                  },
                   "&.Mui-disabled": {
-                    background: "#333",
-                    color: "#fff",
+                    background: "#1c2028",
+                    color: "#8b949e",
                   },
                 }}
               >
-                {sending ? "Sending..." : "Send Message"}
+                {sending ? "$ sending..." : "$ send message"}
               </Button>
             </Box>
 
@@ -376,7 +370,7 @@ const Contact = () => {
                       alignItems: "center",
                       justifyContent: "space-between",
                       p: 2,
-                      borderRadius: "16px",
+                      borderRadius: "6px",
                       background: "rgba(255, 255, 255, 0.02)", // Slightly lighter than card
                       border: "1px solid rgba(255, 255, 255, 0.05)",
                       textDecoration: "none",

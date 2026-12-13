@@ -20,6 +20,11 @@ body {
   color: #c9d1d9;
 }
 
+/* Keep section headings clear of the fixed navbar when jumping to them */
+[id] {
+  scroll-margin-top: 110px;
+}
+
 ::selection {
   background: #39ff88;
   color: #0a0b0d;

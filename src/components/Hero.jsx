@@ -69,7 +69,7 @@ const Hero = () => {
     >
       <Container maxWidth="lg">
         <Typography sx={{ color: "text.secondary", mb: 2.5 }}>
-          <Box component="span" sx={{ color: "primary.main" }}>sourabh@dev</Box>:
+          <Box component="span" sx={{ color: "primary.main" }}>sourabh@sudo-sourabh</Box>:
           <Box component="span" sx={{ color: "secondary.main" }}>~</Box>$ whoami
         </Typography>
 

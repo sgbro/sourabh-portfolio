@@ -140,7 +140,7 @@ const Navbar = () => {
             sx={{ display: "flex", alignItems: "center", pr: 2, color: "text.primary", textDecoration: "none", fontWeight: 700, fontSize: "0.9rem" }}
           >
             <EyeTracking />
-            ~/sourabh<Box component="span" sx={{ color: "primary.main" }}>$</Box>
+            ~/sudo-sourabh<Box component="span" sx={{ color: "primary.main" }}>$</Box>
           </Box>
 
           {/* Desktop Menu */}

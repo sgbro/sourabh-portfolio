@@ -72,17 +72,33 @@ export const EXPERIENCE = [
   },
 ];
 
+// Shown grouped by category, in this order: Gen AI, Backend & Cloud, Frontend.
+export const SKILL_CATEGORIES = ["Gen AI", "Backend & Cloud", "Frontend"];
+
 export const SKILLS = [
-  { name: "React", category: "Frontend", level: 90 },
-  { name: "React Native", category: "Frontend", level: 85 },
-  { name: "JavaScript", category: "Frontend", level: 90 },
-  { name: "TypeScript", category: "Frontend", level: 80 },
-  { name: "HTML/CSS", category: "Frontend", level: 95 },
-  { name: "Node.js", category: "Backend", level: 85 },
-  { name: "Java", category: "Backend", level: 85 },
-  { name: "MongoDB", category: "Backend", level: 80 },
-  { name: "PostgreSQL", category: "Backend", level: 75 },
-  { name: "Docker", category: "Tools", level: 60 },
+  { name: "LLMs", category: "Gen AI" },
+  { name: "AI Agents", category: "Gen AI" },
+  { name: "LangChain", category: "Gen AI" },
+  { name: "LangGraph", category: "Gen AI" },
+  { name: "RAG", category: "Gen AI" },
+  { name: "Prompt Engineering", category: "Gen AI" },
+  { name: "Java", category: "Backend & Cloud" },
+  { name: "Spring Boot", category: "Backend & Cloud" },
+  { name: "Node.js", category: "Backend & Cloud" },
+  { name: "Python", category: "Backend & Cloud" },
+  { name: "Kafka", category: "Backend & Cloud" },
+  { name: "PostgreSQL", category: "Backend & Cloud" },
+  { name: "MySQL", category: "Backend & Cloud" },
+  { name: "MongoDB", category: "Backend & Cloud" },
+  { name: "AWS", category: "Backend & Cloud" },
+  { name: "Azure", category: "Backend & Cloud" },
+  { name: "Kubernetes", category: "Backend & Cloud" },
+  { name: "Docker", category: "Backend & Cloud" },
+  { name: "React", category: "Frontend" },
+  { name: "React Native", category: "Frontend" },
+  { name: "JavaScript", category: "Frontend" },
+  { name: "TypeScript", category: "Frontend" },
+  { name: "HTML/CSS", category: "Frontend" },
 ];
 
 export const PROJECTS = [
@@ -114,8 +130,8 @@ export const PROJECTS = [
 
 export const NAV_LINKS = [
   { title: "About", href: "#about" },
+  { title: "Experience", href: "#experience" },
   { title: "Skills", href: "#skills" },
   { title: "Projects", href: "#projects" },
-  { title: "Experience", href: "#experience" },
   { title: "Contact", href: "#contact" },
 ];

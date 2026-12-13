@@ -133,14 +133,31 @@ const Navbar = () => {
                 gap: 1
             }}
         >
-          {/* Left: Eye Tracker + prompt */}
+          {/* Left: Eye Tracker, memoji + prompt */}
           <Box
             component="a"
             href="#hero"
             sx={{ display: "flex", alignItems: "center", pr: 2, color: "text.primary", textDecoration: "none", fontWeight: 700, fontSize: "0.9rem" }}
           >
-            <EyeTracking />
-            ~/sourabh<Box component="span" sx={{ color: "primary.main" }}>$</Box>
+            <Box sx={{ display: { xs: "none", sm: "flex" } }}>
+              <EyeTracking />
+            </Box>
+            <Box
+              component="img"
+              src="/memoji-96.png"
+              alt=""
+              width={32}
+              height={32}
+              sx={{
+                width: 32,
+                height: 32,
+                mr: 1,
+                borderRadius: "50%",
+                bgcolor: "rgba(57, 255, 136, 0.1)",
+                border: "1px solid rgba(57, 255, 136, 0.35)",
+              }}
+            />
+            ~/sudo-sourabh<Box component="span" sx={{ color: "primary.main" }}>$</Box>
           </Box>
 
           {/* Desktop Menu */}

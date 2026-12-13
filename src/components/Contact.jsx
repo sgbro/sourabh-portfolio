@@ -44,6 +44,8 @@ const validate = ({ name, email, message }) => {
   return errors;
 };
 
+const MotionDiv = motion.div;
+
 const Contact = () => {
   const theme = useTheme();
   const [form, setForm] = useState(EMPTY_FORM);
@@ -180,7 +182,7 @@ const Contact = () => {
       />
 
       <Container maxWidth="sm" sx={{ position: "relative", zIndex: 1 }}>
-        <motion.div
+        <MotionDiv
            initial={{ opacity: 0, y: 50 }}
            whileInView={{ opacity: 1, y: 0 }}
            transition={{ duration: 0.8 }}
@@ -344,7 +346,7 @@ const Contact = () => {
                         zIndex: 1
                       }} 
                     />
-                    <motion.div
+                    <MotionDiv
                       animate={{ scale: [1, 3], opacity: [0.5, 0] }}
                       transition={{ duration: 1.5, repeat: Infinity, ease: "easeOut" }}
                       style={{
@@ -418,7 +420,7 @@ const Contact = () => {
             </Box>
 
           </Paper>
-        </motion.div>
+        </MotionDiv>
       </Container>
 
       <Snackbar

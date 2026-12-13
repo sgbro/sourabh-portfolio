@@ -1,35 +1,34 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Box } from '@mui/material';
 
-const EyeTracking = () => {
+// Maximum distance (px) the pupil can move from the centre of the eye.
+const PUPIL_RADIUS = 3.5;
+
+const Eye = () => {
   const [pupilPos, setPupilPos] = useState({ x: 0, y: 0 });
   const eyeRef = useRef(null);
 
   useEffect(() => {
     const handleMouseMove = (e) => {
       if (!eyeRef.current) return;
-      
+
       const { left, top, width, height } = eyeRef.current.getBoundingClientRect();
-      const eyeCenterX = left + width / 2;
-      const eyeCenterY = top + height / 2;
-      
-      const dx = e.clientX - eyeCenterX;
-      const dy = e.clientY - eyeCenterY;
-      const angle = Math.atan2(dy, dx);
-      
-      // Limit movement radius
-      const radius = 3.5; 
-      const x = Math.cos(angle) * radius;
-      const y = Math.sin(angle) * radius;
-      
-      setPupilPos({ x, y });
+      const angle = Math.atan2(
+        e.clientY - (top + height / 2),
+        e.clientX - (left + width / 2)
+      );
+
+      setPupilPos({
+        x: Math.cos(angle) * PUPIL_RADIUS,
+        y: Math.sin(angle) * PUPIL_RADIUS,
+      });
     };
 
     window.addEventListener('mousemove', handleMouseMove);
     return () => window.removeEventListener('mousemove', handleMouseMove);
   }, []);
 
-  const Eye = () => (
+  return (
     <Box
       ref={eyeRef}
       sx={{
@@ -53,18 +52,18 @@ const EyeTracking = () => {
           bgcolor: '#000000',
           borderRadius: '50%',
           transform: `translate(${pupilPos.x}px, ${pupilPos.y}px)`,
-          transition: 'transform 0.08s ease-out' 
+          transition: 'transform 0.08s ease-out'
         }}
       />
     </Box>
   );
-
-  return (
-    <Box sx={{ display: 'flex', gap: 0.5, mr: 1, alignItems: 'center' }}>
-      <Eye />
-      <Eye />
-    </Box>
-  );
 };
+
+const EyeTracking = () => (
+  <Box sx={{ display: 'flex', gap: 0.5, mr: 1, alignItems: 'center' }}>
+    <Eye />
+    <Eye />
+  </Box>
+);
 
 export default EyeTracking;

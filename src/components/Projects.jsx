@@ -61,7 +61,6 @@ const Projects = () => {
                   </Box>
                 </CardContent>
                 <CardActions sx={{ p: 3, pt: 0 }}>
-                  {project.github && (
                   <Button 
                     size="small" 
                     startIcon={<Github size={16} />}
@@ -71,8 +70,6 @@ const Projects = () => {
                   >
                     Code
                   </Button>
-                  )}
-                  {project.link && (
                   <Button 
                     size="small" 
                     startIcon={<ExternalLink size={16} />}
@@ -82,7 +79,6 @@ const Projects = () => {
                   >
                     Demo
                   </Button>
-                  )}
                 </CardActions>
               </Card>
             </Grid>

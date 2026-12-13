@@ -90,25 +90,25 @@ export const PROJECTS = [
     title: "IntervueAI",
     description: "Real-time mock interview platform powered by AI.",
     tags: ["React", "AI", "Node.js"],
-    link: null, // TODO: live demo URL
-    github: null, // TODO: repo URL
-    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=1000" // TODO: replace placeholder with a real screenshot
+    link: "#",
+    github: "#",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=1000" // Placeholder
   },
   {
     title: "Blendy",
     description: "A social networking application for connecting people.",
     tags: ["React Native", "Firebase", "Social"],
-    link: null, // TODO: live demo URL
-    github: null, // TODO: repo URL
-    image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=1000" // TODO: replace placeholder with a real screenshot
+    link: "#",
+    github: "#",
+    image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=1000" // Placeholder
   },
   {
     title: "WATCHit",
     description: "A video streaming application for personal entertainment.",
     tags: ["React", "API", "Streaming"],
-    link: null, // TODO: live demo URL
-    github: null, // TODO: repo URL
-    image: "https://images.unsplash.com/photo-1574375927938-d5a98e8efe85?auto=format&fit=crop&q=80&w=1000" // TODO: replace placeholder with a real screenshot
+    link: "#",
+    github: "#",
+    image: "https://images.unsplash.com/photo-1574375927938-d5a98e8efe85?auto=format&fit=crop&q=80&w=1000" // Placeholder
   }
 ];
 

@@ -35,7 +35,7 @@ const Contact = () => {
     },
     {
       name: "Instagram",
-      platform: "@sourabh", // Placeholder handle, ideally from constants if available
+      platform: PERSONAL_INFO.socials.instagramHandle,
       icon: <InstagramIcon />,
       color: "#E1306C",
       link: PERSONAL_INFO.socials.instagram,

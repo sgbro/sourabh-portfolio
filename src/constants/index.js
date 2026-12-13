@@ -16,7 +16,7 @@ export const PERSONAL_INFO = {
   name: "Sourabh Gupta",
   role: "Full Stack Developer",
   description: "A passionate FullStack developer focusing on building smart & scalable applications.",
-  experience: "4.5+ Years of Experience",
+  experience: "5+ Years of Experience",
   socials: {
     linkedin: "https://www.linkedin.com/in/sourabh-gupta-a72b67187",
     github: "https://github.com/sgbro",
@@ -24,34 +24,51 @@ export const PERSONAL_INFO = {
     instagramHandle: "@peanut_buttterrrrrr",
     email: "mailto:sourabhgupta815@gmail.com"
   },
-  // DRAFT: written from the role and skills listed on this site. Replace with your own words.
   about: [
-    "I'm a full stack developer with 4.5+ years of experience building web and mobile products end to end, from React and React Native front ends to Node.js and Java services backed by MongoDB and PostgreSQL.",
-    "I enjoy turning rough ideas into reliable, scalable applications, and lately I've been exploring how AI can make products smarter, as in IntervueAI, my real-time mock interview platform.",
+    "I'm a software engineer with 5+ years of experience building backend and full stack systems, currently an SDE-2 at Amazon working on distributed Java microservices on AWS that power cross-border freight booking and shipment orchestration.",
+    "Before Amazon I spent four years at Optum building fintech and healthcare platforms for OptumBank with Spring Boot, React and Azure, from SSO and cloud migrations to a GenAI-powered claim approval system. I started my career as a data engineer at Accenture after a B.Tech in Computer Science from NIT Rourkela.",
+    "Outside work I build side projects like IntervueAI, an AI mock interview platform, and I'm especially interested in LLMs, RAG and agentic AI.",
   ],
 };
 
-// DRAFT: every entry below is a placeholder until real details are filled in.
 // Newest first. `points` are short achievement bullets.
 export const EXPERIENCE = [
   {
-    company: "TODO: Current company",
-    role: "Full Stack Developer",
-    period: "TODO: Start – Present",
-    location: "TODO: City / Remote",
+    company: "Amazon",
+    role: "Software Development Engineer II",
+    period: "May 2026 – Present",
+    location: "Hyderabad, India",
     points: [
-      "TODO: Biggest thing you built or owned here.",
-      "TODO: A measurable result (users, performance, revenue).",
+      "Build distributed Java microservices on AWS (Lambda, Step Functions, DynamoDB, SQS, CDK) powering cross-border freight booking and shipment orchestration for sellers importing into Amazon's fulfillment network.",
+      "Led end-to-end delivery of a new road freight inbound product across multiple microservices and REST APIs, covering booking validation, pricing and fulfillment integration.",
+      "Authored low-level designs for a multi-region logistics program and a major API migration, and drove security hardening and controlled production deployments.",
     ],
-    tech: ["React", "Node.js"],
+    tech: ["Java", "AWS", "DynamoDB", "Step Functions"],
   },
   {
-    company: "TODO: Previous company",
-    role: "TODO: Role",
-    period: "TODO: Start – End",
-    location: "TODO: City / Remote",
-    points: ["TODO: Key contribution."],
-    tech: ["React Native", "Java"],
+    company: "Optum",
+    role: "Senior Software Engineer",
+    period: "Mar 2022 – May 2026",
+    location: "Gurugram, India",
+    points: [
+      "Led full stack systems for OptumBank with Spring Boot, React and Azure, integrating Mastercard Data Connect for secure bank verification and better onboarding conversion.",
+      "Architected SSO (Azure AD, OAuth 2.0/OIDC, SAML) and migrated authentication to Azure (AKS, API Management, Key Vault), reaching 99.9%+ uptime while retiring legacy on-prem clusters.",
+      "Built a GenAI-powered health insurance claim approval system using RAG, LLMs and agentic AI.",
+      "Moved legacy payment, remittance and claims systems to cloud-native, event-driven architecture, delivering 23–25% efficiency gains.",
+      "Built TIN fraud detection microservices and the Provider Working Capital platform for real-time loan disbursement.",
+    ],
+    tech: ["Spring Boot", "React", "Azure", "Kubernetes", "LLMs"],
+  },
+  {
+    company: "Accenture",
+    role: "Data Engineering Analyst",
+    period: "Jun 2021 – Feb 2022",
+    location: "Gurugram, India",
+    points: [
+      "Engineered scalable ETL pipelines on GCP using Python for large-scale data workloads.",
+      "Built real-time streaming systems with BigQuery, Dataflow and Pub/Sub for near real-time analytics.",
+    ],
+    tech: ["Python", "GCP", "BigQuery"],
   },
 ];
 

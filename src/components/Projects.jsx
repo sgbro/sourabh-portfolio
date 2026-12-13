@@ -9,7 +9,7 @@ const toDirName = (title) => `${title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}
 
 const Projects = () => {
   return (
-    <Box id="projects" sx={{ py: 10, bgcolor: "transparent" }}>
+    <Box id="projects" sx={{ py: { xs: 5, md: 6 }, bgcolor: "transparent" }}>
       <Container maxWidth="lg">
         <TerminalHeading command="ls -la ./projects" title="Featured Projects" />
         <Box sx={{ display: "grid", gridTemplateColumns: { xs: "1fr", md: "repeat(3, minmax(0, 1fr))" }, gap: 3 }}>

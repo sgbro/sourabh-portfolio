@@ -5,7 +5,7 @@ import TerminalHeading from "./TerminalHeading";
 
 const About = () => {
   return (
-    <Box id="about" sx={{ py: 10, bgcolor: "transparent" }}>
+    <Box id="about" sx={{ py: { xs: 5, md: 6 }, bgcolor: "transparent" }}>
       <Container maxWidth="lg">
         <TerminalHeading command="cat about.md" title="About Me" />
         <Box

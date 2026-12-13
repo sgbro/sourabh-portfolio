@@ -60,11 +60,11 @@ const Hero = () => {
     <Box
       id="hero"
       sx={{
-        minHeight: "92vh",
+        minHeight: { xs: "auto", md: "80vh" },
         display: "flex",
         alignItems: "center",
         pt: { xs: 14, md: 10 },
-        pb: { xs: 8, md: 6 },
+        pb: { xs: 5, md: 4 },
       }}
     >
       <Container maxWidth="lg">

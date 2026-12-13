@@ -15,7 +15,7 @@ const shortHash = (text) => {
 
 const Experience = () => {
   return (
-    <Box id="experience" sx={{ py: 10 }}>
+    <Box id="experience" sx={{ py: { xs: 5, md: 6 } }}>
       <Container maxWidth="lg">
         <TerminalHeading command="git log --career --oneline" title="Experience" />
         <Box

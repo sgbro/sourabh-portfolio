@@ -21,9 +21,9 @@ function App() {
         <Navbar />
         <Hero />
         <About />
+        <Experience />
         <Skills />
         <Projects />
-        <Experience />
         <Contact />
         <Footer />
       </Box>

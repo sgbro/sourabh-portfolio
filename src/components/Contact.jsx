@@ -165,7 +165,7 @@ const Contact = () => {
   };
 
   return (
-    <Box id="contact" sx={{ py: 10, position: "relative", overflow: "hidden" }}>
+    <Box id="contact" sx={{ py: { xs: 5, md: 6 }, position: "relative", overflow: "hidden" }}>
       {/* Background Glow */}
       <Box
         sx={{
